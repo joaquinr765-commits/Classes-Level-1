@@ -1,0 +1,32 @@
+/* https://images.pexels.com/photos/1454377/pexels-photo-1454377.jpeg */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+}
+
+.hero {
+    height: 200vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-image:  url(https://images.pexels.com/photos/1454377/pexels-photo-1454377.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}   
+
+.hero h1 {
+    font-size: 40px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5)
+}
+
+.hero p {
+    font-size: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5)
+    ;
+}
